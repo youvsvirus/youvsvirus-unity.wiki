@@ -11,5 +11,5 @@
 *Note*: Attach the background camera in ALL scenes which will make sure that the background is always simply black.
 
 #  Settings during build
-* Make sure that your Edit --> Project Settings --> Player --> Settings for WebGL --> Default Canvas Widht / Height is set to 1024 x 576
+* Make sure that your Edit --> Project Settings --> Player --> Settings for WebGL --> Default Canvas Width / Height is set to 1024 x 576
    
